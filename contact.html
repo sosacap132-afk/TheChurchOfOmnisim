@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Omnisim Church</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Omnisim logo" class="logo">
+        <div class="brand-text">
+          <h1>Omnisim Church</h1>
+        </div>
+      </a>
+      <nav class="primary-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="sermons/index.html">Sermons</a></li>
+          <li><a href="tribute-cheryl-sholds.html">Tribute</a></li>
+          <li><a href="covenant.html">Covenant</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>Contact Us</h2>
+    <p>Use the form below to reach the Omnisim leadership team. Replace the Formspree action URL with your own Formspree endpoint (or another form service) before going live.</p>
+
+    <form id="contact-form" action="https://formspree.io/f/yourFormID" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send</button>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <h3>Other ways to reach us</h3>
+    <p>Email: <a href="mailto:info@omnisim.org">info@omnisim.org</a> — replace with your real address.</p>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>&copy; 2025 Omnisim Church.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
